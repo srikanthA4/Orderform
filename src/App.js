@@ -20,9 +20,7 @@ function App() {
           />
         
       )}
-      {/* <footer className="footer">
-        © {new Date().getFullYear()} My Order App | React + FakeStoreAPI
-      </footer> */}
+     
     </div>
   );
 }
